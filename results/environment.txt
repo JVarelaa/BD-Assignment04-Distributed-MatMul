@@ -1,0 +1,65 @@
+
+===== date =====
+2026-11-28T18:50:30+00:00
+
+===== os =====
+NAME="Fedora Linux"
+VERSION="44 (Workstation Edition)"
+Linux 7.1.7-200.fc44.x86_64 x86_64
+
+===== cpu =====
+CPU(s):                                  12
+Model name:                              13th Gen Intel(R) Core(TM) i5-1335U
+Thread(s) per core:                      2
+Core(s) per socket:                      10
+Socket(s):                               1
+CPU(s) scaling MHz:                      75%
+CPU max MHz:                             4600.0000
+CPU min MHz:                             400.0000
+L1d cache:                               352 KiB (10 instances)
+L1i cache:                               576 KiB (10 instances)
+L2 cache:                                6.5 MiB (4 instances)
+L3 cache:                                12 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-11
+
+===== hybrid cores =====
+P-cores (cpu_core): 0-3
+E-cores (cpu_atom): 4-11
+
+===== frequency policy =====
+governor: performance
+platform_profile: performance
+no_turbo: 0
+AC online: 1
+
+===== memory =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       2.8Gi       2.1Gi       297Mi       3.2Gi       4.6Gi
+Swap:          7.4Gi        53Mi       7.4Gi
+
+===== load =====
+4.19 1.96 0.76 3/862 7752
+
+===== gcc =====
+gcc (GCC) 16.2.1 20260819 (Red Hat 16.2.1-2)
+CFLAGS: -O2 -std=c17 -Wall -Wextra -ffp-contract=off (BS=64); matmul3 + -fopenmp; matmul4_mpi + MPICH
+libgomp: /usr/lib64/libgomp.so.1.0.0
+
+===== glibc =====
+ldd (GNU libc) 2.43
+
+===== python =====
+Python 3.14.6
+
+===== analysis venv =====
+numpy 2.5.4
+matplotlib 3.11.2
+reportlab 5.0.1
+
+===== mpi =====
+MPICH Version:      5.0.2
+MPICH Release date: Fri Sep 25 20:45:26 UTC 2026
+MPICH ABI:          18:2:6
+MPICH Device:       ch4:ucx ofi
+launcher: Hydra (mpiexec -bind-to user:<cpu list>); single machine, intra-node shared-memory transport

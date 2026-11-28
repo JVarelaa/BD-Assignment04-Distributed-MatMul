@@ -1,0 +1,4 @@
+numpy==2.5.4
+matplotlib==3.11.2
+reportlab==5.0.1
+mpich==5.0.2
